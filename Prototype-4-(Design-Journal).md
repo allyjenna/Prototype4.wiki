@@ -19,7 +19,7 @@ In an exploration game, would players prefer a more structured, task-oriented ex
 * good museum aspect - could play off of that with the art and the viewer. 
 * Player prefers tasks - gives a purpose but aesthetics could be enough with the environments for some people 
 * builds an exhibit once you complete each task (ex: complete the moon it will add a moon in a glass) 
-* - interesting approach and can go really well with having a background story to give more context 
+* interesting approach and can go really well with having a background story to give more context 
 * seeing the world from a different view gives you a different scenario so add a twist (ex: add aliens on the moon but not in the pairing just in the landscape)  
 * adding progression would make the game more engaging 
 * sometimes paintings have a red rope around them so after you unlock a game the rope can be removed. 
@@ -28,4 +28,4 @@ In an exploration game, would players prefer a more structured, task-oriented ex
 
 
 # **Reflection on result of playtest:** What did you learn? If you were to continue working on the prototype, what changes would you make?
-I learnt that there is somewhat of a divide between whether players prefer simply exploring or whether players prefer having tasks/mini-games. If I were to continue working on the prototype, I would still keep it as an exploring game. Players can explore all the paintings when they please and do not have to unlock anything. Although, in order to also accommodate those who want more action to engage them, there will be a mini-game inside each painting that they can play. This will also include elements of interactivity within the painting. Types of interactivity could be being able to move things around, jump on things and being able to pick things up. Making the game like this accounts for both types of players' interests and lets them play in a way that suits them. 
+I learnt that there is somewhat of a divide between whether players prefer simply exploring or whether players prefer having tasks/mini-games. If I were to continue working on the prototype, I would still keep it as an exploring game. Players can explore all the paintings when they please and do not have to unlock anything. Although, in order to also accommodate those who want more action to engage them, there will be a mini-game inside each painting that they can play. This will also include elements of interactivity within the painting. Types of interactivity could be being able to move things around, jump on things and being able to pick things up. Making the game like this accounts for both types of players' interests and lets them play in a way that suits them. The game allows a player who wants to just explore to play a game if they decide to but does not require them to play it. The game also allows a player who wanted to play games the ability to just explore without the stress of having to beat a game to continue. 
